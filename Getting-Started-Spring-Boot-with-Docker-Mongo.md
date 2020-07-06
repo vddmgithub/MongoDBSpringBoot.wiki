@@ -56,7 +56,7 @@ Command: docker run -p 27017:27017 mongo
 
 ### Java Program
 Use the exposed port in application.
-https://github.com/vddmgithub/MongoDBSpringBoot/blob/master/images/ApplicationYamlWithPort.png
+![ApplicationYmlWithPort](https://github.com/vddmgithub/MongoDBSpringBoot/blob/master/images/ApplicationYamlWithPort.png)
 
 **Spotting this Application Logs**
 ![](https://github.com/vddmgithub/MongoDBSpringBoot/blob/master/images/ApplicationStartLogs.png)
