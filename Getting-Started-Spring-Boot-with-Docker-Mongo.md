@@ -62,5 +62,5 @@ https://github.com/vddmgithub/MongoDBSpringBoot/blob/master/images/ApplicationYa
 ![](https://github.com/vddmgithub/MongoDBSpringBoot/blob/master/images/ApplicationStartLogs.png)
 
 ### Seeing the documents getting persisted in MongoCompass
-https://github.com/vddmgithub/MongoDBSpringBoot/blob/master/images/MongoCompass.png
+![MongoCompass](https://github.com/vddmgithub/MongoDBSpringBoot/blob/master/images/MongoCompass.png)
 
