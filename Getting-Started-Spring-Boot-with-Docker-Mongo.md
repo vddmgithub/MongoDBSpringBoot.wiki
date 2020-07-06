@@ -32,4 +32,8 @@ Pull the Mongo Images from DockerHub
 ### Docker Images (now this should list Mongo too)
 ![](https://github.com/vddmgithub/MongoDBSpringBoot/blob/master/images/DockerCommands1.png)
 
+### As of now no container are running...
+![](https://github.com/vddmgithub/MongoDBSpringBoot/blob/master/images/NoAppRunning.png)
 
+## Kick Start Docker Mongo
+![DockerMongoStart](https://github.com/vddmgithub/MongoDBSpringBoot/blob/master/images/DockerStartCommand.png)
