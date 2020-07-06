@@ -16,5 +16,20 @@ The above picture shows HelloWorld is not image is not there,  then docker pulls
 Now lets check what images are there 
 ![](https://github.com/vddmgithub/MongoDBSpringBoot/blob/master/images/DockerImagesCommand.png)
 
+## About Docker
+![How Docker Works](https://github.com/vddmgithub/MongoDBSpringBoot/blob/master/images/How%20Docker%20Works.png)
+
+## Docker Flow
+![](https://github.com/vddmgithub/MongoDBSpringBoot/blob/master/images/DockerFlow.png)
+
+## Getting Started on Mongo using Docker
+Pull the Mongo Images from DockerHub
+![](https://github.com/vddmgithub/MongoDBSpringBoot/blob/master/images/DockerPullMongo.png)
+
+### Docker Pull command on Command Prompt
+![](https://github.com/vddmgithub/MongoDBSpringBoot/blob/master/images/DockerPullMongoTerminal.png)
+
+### Docker Images (now this should list Mongo too)
+![](https://github.com/vddmgithub/MongoDBSpringBoot/blob/master/images/DockerCommands1.png)
 
 
