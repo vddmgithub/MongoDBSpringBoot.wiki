@@ -37,3 +37,30 @@ Pull the Mongo Images from DockerHub
 
 ## Kick Start Docker Mongo
 ![DockerMongoStart](https://github.com/vddmgithub/MongoDBSpringBoot/blob/master/images/DockerStartCommand.png)
+
+You can see on the Docker For Mac App that one container is running as shown below
+![](https://github.com/vddmgithub/MongoDBSpringBoot/blob/master/images/MongoContainerRunning.png)
+
+## Connecting via Java Code
+Following steps needs to be followed
+1. Kills the container
+2. Restart with Port forwarding
+3. Using the above port need to connect via Java program
+
+### Step 1 : Kill Mongo Container
+Control + C --- would kill the process that runs the container as well.
+![](https://github.com/vddmgithub/MongoDBSpringBoot/blob/master/images/ListOfRunningContainers.png)
+
+### Restarting running instance with Port Forwarding
+Command: docker run -p 27017:27017 mongo
+
+### Java Program
+Use the exposed port in application.
+https://github.com/vddmgithub/MongoDBSpringBoot/blob/master/images/ApplicationYamlWithPort.png
+
+**Spotting this Application Logs**
+![](https://github.com/vddmgithub/MongoDBSpringBoot/blob/master/images/ApplicationStartLogs.png)
+
+### Seeing the documents getting persisted in MongoCompass
+https://github.com/vddmgithub/MongoDBSpringBoot/blob/master/images/MongoCompass.png
+
