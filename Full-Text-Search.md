@@ -23,5 +23,8 @@ Notice that Java Guru is not selected as name property is not indexed.
 
 ![Weighted Indexes Code Snippet](https://github.com/vddmgithub/MongoDBSpringBoot/blob/master/images/WeightedIndexesExample.png)
 
+### Executing Full Text Search
+
+
 
 
