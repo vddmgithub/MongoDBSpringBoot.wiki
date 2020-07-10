@@ -11,3 +11,6 @@ Of these sorting and paging are optional.
 ![Query Definition](https://github.com/vddmgithub/MongoDBSpringBoot/blob/master/images/QueryExample.png)
 
 ![QueryFilters](https://github.com/vddmgithub/MongoDBSpringBoot/blob/master/images/MongoFilterOperations.png)
+
+![MongoTemplate](https://github.com/vddmgithub/MongoDBSpringBoot/blob/master/images/MongoTemplateIntro.png)
+
