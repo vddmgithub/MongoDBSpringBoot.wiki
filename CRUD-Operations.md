@@ -9,5 +9,6 @@
 First delete al documents and then seed the documents meaning add documents
 ![DeleteAndSeed](https://github.com/vddmgithub/MongoDBSpringBoot/blob/master/images/DeleteAndInsertSeed.png)
 
-
+### Inserting Individually
+![Individual Insertion](https://github.com/vddmgithub/MongoDBSpringBoot/blob/master/images/InsertIndividually.png)
 
